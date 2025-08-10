@@ -1,0 +1,47 @@
+.app {
+  max-width: 500px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: sans-serif;
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+input {
+  padding: 0.5rem;
+  width: 60%;
+  font-size: 1rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-list li {
+  background: #fff;
+  padding: 0.7rem;
+  margin: 0.5rem 0;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.buttons button {
+  margin-left: 10px;
+}
